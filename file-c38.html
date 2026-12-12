@@ -1,0 +1,430 @@
+
+<div class="phone">
+
+  
+  <section id="loginScreen" class="screen active">
+    <div class="login-hero">
+      <div class="brand">
+        <svg width="46" height="46" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M6 42c10-2 17-9 19-19 5 7 12 9 19 7-5 12-17 21-29 24z" fill="#e9b96a"></path>
+          <path d="M25 30c6-3 11-8 13-15 2 6 1 12-2 16z" fill="#f7d79a"></path>
+          <circle cx="44" cy="19" r="5.5" fill="#e9b96a"></circle>
+          <path d="M49 21l8 3-8 3z" fill="#c9963f"></path>
+        </svg>
+        <div>
+          <span class="word">AGLE</span>
+          <span class="sub">WEB COMMERCE</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="login-card">
+      <div class="tabs">
+        <button class="on" id="tabSignIn">Sign in</button>
+        <button id="tabCreate">Create account</button>
+      </div>
+
+      <h1>👋 Welcome Back!</h1>
+      <p class="hint">Sign in to continue</p>
+
+      <form>
+        <div class="field">
+          <input type="text" placeholder="Email or username" autocomplete="username">
+        </div>
+        <div class="field plain">
+          <input type="password" placeholder="Password" autocomplete="current-password" id="pw">
+          <button class="eye" type="button" aria-label="Show password">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9db0be" stroke-width="1.7">
+              <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z"></path>
+              <circle cx="12" cy="12" r="3"></circle>
+            </svg>
+          </button>
+        </div>
+        <div class="row-between">
+          <label class="check"><input type="checkbox"> Stay signed in</label>
+          <a class="link" href="#">Forgot?</a>
+        </div>
+        <button class="btn-gold" type="submit">
+          Sign in
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#1a1206" stroke-width="2.2">
+            <path d="M4 12h15M13 6l6 6-6 6"></path>
+          </svg>
+        </button>
+      </form>
+
+      <p class="foot-note">No account yet? <a class="link" href="#">Create one</a></p>
+      <p class="secured">SECURED WITH 256-BIT ENCRYPTION</p>
+    </div>
+  </section>
+
+  
+  <div id="app" class="hidden">
+    <header class="topbar">
+      <div class="brand">
+        <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M6 42c10-2 17-9 19-19 5 7 12 9 19 7-5 12-17 21-29 24z" fill="#e9b96a"></path>
+          <circle cx="44" cy="19" r="5.5" fill="#e9b96a"></circle>
+          <path d="M49 21l8 3-8 3z" fill="#c9963f"></path>
+        </svg>
+        <div>
+          <span class="word">AGLE</span>
+          <span class="sub">WEB COMMERCE</span>
+        </div>
+      </div>
+      <div class="top-actions">
+        <button class="icon-btn gold" aria-label="Download">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#1a1206" stroke-width="2.2">
+            <path d="M12 4v11M7 11l5 5 5-5M5 20h14"></path>
+          </svg>
+        </button>
+        <button class="icon-btn" aria-label="Notifications">
+          <span class="badge">0</span>
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#cfd9e1" stroke-width="1.8">
+            <path d="M18 16v-5a6 6 0 10-12 0v5l-2 3h16z"></path>
+            <path d="M10 21h4"></path>
+          </svg>
+        </button>
+        <div class="avatar">BB</div>
+      </div>
+    </header>
+
+    <main>
+      
+      <section id="view-dashboard" class="view active">
+        <div class="hero">
+          <div class="timer"><span class="dot"></span> WITHDRAWAL IN <b id="countdown">4d 07:37:06</b></div>
+          <div class="greet-label">GOOD AFTERNOON</div>
+          <h2 class="greet-name">Bmour Bvaati,</h2>
+          <p class="greet-sub">your desk is all set</p>
+          <div class="upline">UPLINE <b>Keingkev</b></div>
+        </div>
+
+        <div class="meta">
+          <div class="meta-card">
+            <div class="meta-ico">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M8 3v4M16 3v4M3 11h18"></path>
+              </svg>
+            </div>
+            <div>
+              <div class="k">JOINED DATE</div>
+              <div class="v">Aug 26, 2025</div>
+            </div>
+          </div>
+          <div class="meta-card">
+            <div class="meta-ico">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="12" cy="12" r="8"></circle><path d="M12 8v8M9.5 10.2h4a1.8 1.8 0 010 3.6h-3"></path>
+              </svg>
+            </div>
+            <div>
+              <div class="k">MEMBERSHIP AMOUNT</div>
+              <div class="v">$0.00</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <div class="card-title">SERVICES</div>
+            <div class="mship">
+              <label for="membership">MEMBERSHIP</label>
+              <select id="membership">
+                <option selected="">Titanium</option>
+                <option>Platinum</option>
+                <option>Gold</option>
+                <option>Silver</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="upgrade-row">
+            <button class="btn-upgrade">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1a1206" stroke-width="2">
+                <path d="M3 17l4-9 5 6 5-9 4 12z"></path>
+              </svg>
+              Upgrade
+            </button>
+            <span class="pill">PENDING</span>
+          </div>
+
+          <div class="jobs">
+            <div class="job">
+              <div class="jico">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="4" y="4" width="16" height="16" rx="3"></rect><path d="M9 9h6v6H9z"></path>
+                </svg>
+              </div>
+              <div>
+                <div class="jt">AI Jobs</div>
+                <div class="js">Wait for approval of membership</div>
+              </div>
+            </div>
+            <div class="job">
+              <div class="jico">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 4v16M5 9h14M7 15h10"></path>
+                </svg>
+              </div>
+              <div>
+                <div class="jt">Interpretation</div>
+                <div class="js">Wait for approval of membership</div>
+              </div>
+            </div>
+            <div class="job">
+              <div class="jico">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M6 4h9l4 4v12H6z"></path><path d="M9 12h6M9 16h4"></path>
+                </svg>
+              </div>
+              <div>
+                <div class="jt">Transcription</div>
+                <div class="js">Wait for approval of membership</div>
+              </div>
+            </div>
+            <div class="job">
+              <div class="jico">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M4 7h10M4 12h7M4 17h5"></path><path d="M16 11l4 3-4 3z"></path>
+                </svg>
+              </div>
+              <div>
+                <div class="jt">Translation</div>
+                <div class="js">Wait for approval of membership</div>
+              </div>
+            </div>
+          </div>
+
+          <button class="loadmore">
+            Load more
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M6 9l6 6 6-6"></path>
+            </svg>
+          </button>
+        </div>
+
+        <div class="quick">
+          <button class="qitem">
+            <div class="qico">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"></path>
+              </svg>
+            </div>
+            <span>Transactions</span>
+          </button>
+          <button class="qitem">
+            <div class="qico">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 4v11M7 11l5 5 5-5M5 20h14"></path>
+              </svg>
+            </div>
+            <span>Deposit</span>
+          </button>
+          <button class="qitem">
+            <div class="qico">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="4" y="4" width="16" height="16" rx="3"></rect><path d="M12 8v8M9.5 10.5h3.2a1.6 1.6 0 010 3.2H9.5"></path>
+              </svg>
+            </div>
+            <span>Deposit Log</span>
+          </button>
+          <button class="qitem">
+            <div class="qico">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M4 8h13l-3-3M20 16H7l3 3"></path>
+              </svg>
+            </div>
+            <span>Transfer</span>
+          </button>
+          <button class="qitem">
+            <div class="qico">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M21 4L3 11l6 2 2 6z"></path>
+              </svg>
+            </div>
+            <span>Withdraw</span>
+          </button>
+          <button class="qitem">
+            <div class="qico">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="3" y="9" width="18" height="11" rx="2"></rect><path d="M12 9v11M12 9c-4 0-6-2-6-3.5S8 3 9.5 4 12 9 12 9zM12 9c4 0 6-2 6-3.5S16 3 14.5 4 12 9 12 9z"></path>
+              </svg>
+            </div>
+            <span>Affiliates</span>
+          </button>
+        </div>
+      </section>
+
+      
+      <section id="view-wallet" class="view">
+        <div class="card">
+          <div class="card-head">
+            <div class="card-title">WALLETS</div>
+            <a class="card-link" href="#">History</a>
+          </div>
+
+          <div class="wrow">
+            <div class="wico">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                <path d="M12 4v16M15.5 8.2h-4a2.2 2.2 0 000 4.4h1.4a2.2 2.2 0 010 4.4h-4"></path>
+              </svg>
+            </div>
+            <div class="wmain">
+              <div class="wtitle">Wallet Balance</div>
+              <div class="wsub">USD · available</div>
+            </div>
+            <div class="wamt big">$78.00<small>$0.00</small></div>
+          </div>
+
+          <div class="wrow">
+            <div class="wico">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                <path d="M3 9l9-5 9 5v10a1 1 0 01-1 1H4a1 1 0 01-1-1z"></path><path d="M3 12h18"></path>
+              </svg>
+            </div>
+            <div class="wmain">
+              <div class="wtitle">Total Deposited</div>
+              <div class="wsub">USD · lifetime</div>
+            </div>
+            <div class="wamt">$0.00<small>lifetime</small></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><div class="card-title">ALL STATISTIC</div></div>
+          <div class="stats">
+            <div class="stat">
+              <div class="sico">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                  <path d="M4 8h13l-3-3M20 16H7l3 3"></path>
+                </svg>
+              </div>
+              <div class="sv">0</div>
+              <div class="sl">All Transactions</div>
+            </div>
+            <div class="stat">
+              <div class="sico g">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                  <path d="M12 4v11M7 11l5 5 5-5M5 20h14"></path>
+                </svg>
+              </div>
+              <div class="sv">$0.00</div>
+              <div class="sl">Total Deposit</div>
+            </div>
+            <div class="stat">
+              <div class="sico g">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                  <path d="M21 4L3 11l6 2 2 6z"></path>
+                </svg>
+              </div>
+              <div class="sv">$0.00</div>
+              <div class="sl">Total Withdrawal</div>
+            </div>
+            <div class="stat">
+              <div class="sico">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                  <path d="M4 16l5-5 4 3 7-8"></path><path d="M15 6h5v5"></path>
+                </svg>
+              </div>
+              <div class="sv">$0.00</div>
+              <div class="sl">Today's Earnings</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><div class="card-title">AFFILIATE URL</div></div>
+          <div class="affbox">
+            <input id="affUrl" value="https://eaglewebcommerce.com/register?ref=BB78" readonly="">
+            <button class="copy">COPY</button>
+          </div>
+          <p style="font-size:11px;color:#5f7280;margin:12px 0 0">18 people are joined by using URL</p>
+        </div>
+      </section>
+
+      
+      <section id="view-team" class="view">
+        <div class="card">
+          <div class="card-head"><div class="card-title">TEAM</div><span class="pill">0 ACTIVE</span></div>
+          <div class="team-row">
+            <div class="team-av">KB</div>
+            <div>
+              <div class="tn">Keingkev</div>
+              <div class="tm">Upline · Titanium</div>
+            </div>
+            <div class="tv">$0.00</div>
+          </div>
+          <div class="team-row">
+            <div class="team-av">BB</div>
+            <div>
+              <div class="tn">Bmour Bvaati</div>
+              <div class="tm">You · Titanium · pending</div>
+            </div>
+            <div class="tv">$78.00</div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head"><div class="card-title">DIRECT REFERRALS</div></div>
+          <p style="font-size:12px;color:#7d8f9e;margin:0">18 people are joined by using your URL. No commission has been earned yet.</p>
+        </div>
+      </section>
+
+      
+      <section id="view-settings" class="view">
+        <div class="card">
+          <div class="card-head"><div class="card-title">ACCOUNT</div></div>
+          <div class="team-row"><div class="team-av">BB</div><div><div class="tn">Bmour Bvaati</div><div class="tm">Upline: Keingkev</div></div></div>
+          <div class="team-row"><div><div class="tn">Membership</div><div class="tm">Awaiting approval</div></div><div class="tv" style="color:var(--gold)">Titanium</div></div>
+          <div class="team-row"><div><div class="tn">Wallet</div><div class="tm">USD · available</div></div><div class="tv">$78.00</div></div>
+          <div class="team-row"><div><div class="tn">Total Deposited</div><div class="tm">lifetime</div></div><div class="tv">$0.00</div></div>
+        </div>
+        <div class="card" style="text-align:center">
+          <button class="btn-gold" style="max-width:220px;margin:0 auto">Sign out</button>
+        </div>
+      </section>
+    </main>
+
+    <nav class="tabbar">
+      <button class="tab on" data-tab="dashboard">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+          <rect x="3" y="3" width="7" height="7" rx="2"></rect><rect x="14" y="3" width="7" height="7" rx="2"></rect>
+          <rect x="3" y="14" width="7" height="7" rx="2"></rect><rect x="14" y="14" width="7" height="7" rx="2"></rect>
+        </svg>
+        DASHBOARD
+      </button>
+      <button class="tab" data-tab="team">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+          <circle cx="9" cy="8" r="3.2"></circle><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"></path>
+          <path d="M16 5.5a3 3 0 010 5.6M17.5 20c0-2.4-.7-4-2-5"></path>
+        </svg>
+        TEAM
+      </button>
+      <div class="fab-wrap">
+        <button class="fab">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1a1206" stroke-width="2">
+            <path d="M21 12a8 8 0 01-8 8H8l-5 3 1.5-5A8 8 0 1121 12z"></path>
+          </svg>
+          CHAT
+        </button>
+      </div>
+      <button class="tab" data-tab="wallet">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+          <rect x="3" y="6" width="18" height="13" rx="3"></rect><path d="M3 10h18M16.5 14.5h1.5"></path>
+        </svg>
+        WALLET
+      </button>
+      <button class="tab" data-tab="settings">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+          <circle cx="12" cy="12" r="3.2"></circle>
+          <path d="M12 3l1.4 2.2 2.5-.5.7 2.5 2.4.9-.9 2.4L20 12l-1.9 1.5.9 2.4-2.4.9-.7 2.5-2.5-.5L12 21l-1.4-2.2-2.5.5-.7-2.5-2.4-.9.9-2.4L4 12l1.9-1.5-.9-2.4 2.4-.9.7-2.5 2.5.5z"></path>
+        </svg>
+        SETTINGS
+      </button>
+    </nav>
+  </div>
+
+  <div class="toast" id="toast"></div>
+</div>
+
+
+
